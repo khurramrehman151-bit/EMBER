@@ -1,0 +1,6 @@
+{
+  "name": "Ember",
+  "description": "A 3D-cat atmospheric side-scrolling runner through five apocalyptic rounds with checkpoints, selectable cat breeds, dynamic time of day, and Android PWA touch support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

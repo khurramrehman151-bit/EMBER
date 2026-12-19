@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="62%" r="68%">
+      <stop offset="0%" stop-color="#c4642a" />
+      <stop offset="42%" stop-color="#6b2014" />
+      <stop offset="78%" stop-color="#220a0d" />
+      <stop offset="100%" stop-color="#050304" />
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#ffd080" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffd080" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)" />
+  <circle cx="256" cy="240" r="190" fill="url(#glow)" />
+  <!-- Crimson scarf fluttering behind -->
+  <path d="M210 318 C156 312, 118 338, 78 330 L92 356 C132 362, 174 342, 224 346 Z" fill="#a3222d" />
+  <path d="M196 322 C164 316, 134 328, 108 324 L112 334 C138 338, 166 328, 198 332 Z" fill="#c4303a" />
+  <!-- Stylized cat silhouette -->
+  <g transform="translate(256, 266)">
+    <!-- Left ear -->
+    <path d="M-92 -28 L-108 -134 L-22 -74 Z" fill="#170a08" />
+    <path d="M-82 -42 L-94 -108 L-38 -66 Z" fill="#8e3519" opacity="0.7" />
+    <!-- Right ear -->
+    <path d="M92 -28 L108 -134 L22 -74 Z" fill="#170a08" />
+    <path d="M82 -42 L94 -108 L38 -66 Z" fill="#8e3519" opacity="0.7" />
+    <!-- Head -->
+    <ellipse cx="0" cy="-6" rx="108" ry="86" fill="#170a08" />
+    <!-- Warm rim highlight -->
+    <path d="M-90 -46 Q0 -110 90 -46" fill="none" stroke="#f09a45" stroke-width="5" opacity="0.65" />
+    <!-- Glowing eyes -->
+    <ellipse cx="-42" cy="-12" rx="22" ry="18" fill="#e6ff7a" />
+    <ellipse cx="42" cy="-12" rx="22" ry="18" fill="#e6ff7a" />
+    <rect x="-46" y="-26" width="8" height="28" rx="4" fill="#120804" />
+    <rect x="38" y="-26" width="8" height="28" rx="4" fill="#120804" />
+    <!-- Nose -->
+    <path d="M-12 20 L12 20 L0 34 Z" fill="#d78a8a" />
+    <!-- Whiskers -->
+    <g stroke="#f1dccb" stroke-width="3" stroke-linecap="round" opacity="0.6">
+      <line x1="-68" y1="22" x2="-122" y2="12" />
+      <line x1="-68" y1="32" x2="-126" y2="38" />
+      <line x1="68" y1="22" x2="122" y2="12" />
+      <line x1="68" y1="32" x2="126" y2="38" />
+    </g>
+    <!-- Collar scarf -->
+    <rect x="-78" y="68" width="156" height="30" rx="14" fill="#9f202a" />
+    <rect x="-70" y="72" width="140" height="8" rx="4" fill="#cf3d47" opacity="0.55" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --ember-bg: #050304;
+  --ember-ink: #f1dccb;
+  --ember-muted: #c9a58c;
+  --ember-dim: #a78a78;
+  --ember-accent: #e0873a;
+  --ember-crimson: #c4232f;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-ui: "Plus Jakarta Sans", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: var(--ember-bg);
+    color: var(--ember-ink);
+    overflow: hidden;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-area-shell {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.touch-control-zone {
+  touch-action: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ember-motion {
+    transition: none !important;
+    animation: none !important;
+  }
+}
